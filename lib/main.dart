@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:movu/core/configs/theme/app_theme.dart';
+import 'package:movu/presentation/splash/pages/splash.dart';
 
 void main() {
   runApp(const MyApp());
@@ -14,7 +15,7 @@ class MyApp extends StatelessWidget {
       theme: AppTheme.lightTheme,
       darkTheme: AppTheme.darkTheme,
       debugShowCheckedModeBanner: false,
-      home:  Container(),
+      home:  SplashScreen(),
     );
   }
 }
